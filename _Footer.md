@@ -1,3 +1,9 @@
+
+
+
+
+# linux 开启 coredump
+
 ```shell
 # 临时
 ulimit -c
@@ -5,6 +11,7 @@ unlimited
 
 # 文件
 /etc/profile
+
 ulimit -S -c unlimited > /dev/null 2>&1
 source /etc/profile
 
@@ -21,4 +28,5 @@ cat /proc/39163/coredump_filter
 
 ## 参考
 
-[开启core]: https://www.cnblogs.com/sky-heaven/p/8426929.html
+[开启core]: 
+https://www.cnblogs.com/sky-heaven/p/8426929.html
